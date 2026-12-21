@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="noimageindex" name="robots"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#0b1f6b" name="theme-color"/>
+<script>(function(){var d=document.documentElement,l=null;d.classList.add("js");try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang")}catch(e){}if(l==="fr"||l==="ar"||l==="ja"||l==="ko"){d.lang=l;if(l==="ar")d.dir="rtl";d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},1500)}})();</script>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="Slender, soft continuum robots for minimally invasive medicine and telecystoscopy: questions, fields and an interactive 3D bladder. By Imane Ferradj." name="description"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link crossorigin="" rel="preconnect" href="https://fonts.gstatic.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&amp;family=Albert+Sans:wght@400..600&amp;family=Noto+Naskh+Arabic:wght@500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500&amp;family=Shippori+Mincho:wght@500;600&amp;family=Gowun+Batang&amp;family=IBM+Plex+Sans+KR:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="assets/styles.css" rel="stylesheet"/>
+<script src="assets/analytics.js"></script>
+<script defer="" src="assets/i18n.js"></script>
+<script defer="" src="assets/script.js"></script>
+<script defer="" src="assets/steer.js"></script>
+<script defer="" src="assets/steer3d.js"></script>
+<script defer="" src="assets/directions.js"></script>
+<title data-i18n="tm">Minimally invasive medicine — Imane Ferradj</title>
+<meta content="Minimally invasive medicine — Imane Ferradj" property="og:title"/>
+<meta content="Slender, soft continuum robots for minimally invasive medicine and telecystoscopy: questions, fields and an interactive 3D bladder. By Imane Ferradj." property="og:description"/>
+<meta content="https://imaneferradj.github.io/img/share-preview.jpg" property="og:image"/>
+<meta content="https://imaneferradj.github.io/medicine.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://imaneferradj.github.io/medicine.html" rel="canonical"/>
+</head>
+<body id="top" class="page-lapis home">
+<a class="skip-link" data-i18n="t137" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="nav-inner">
+<a class="brand page-link" href="index.html">Imane Ferradj</a>
+<div class="lang-switch">
+<select aria-label="Language / Langue / اللغة / 言語 / 언어">
+<option value="en">English</option>
+<option value="fr">Français</option>
+<option value="ar" lang="ar">العربية</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+<span></span><span></span>
+</button>
+<nav class="nav-links">
+<a href="medicine.html" aria-current="page" data-i18n="d1">Medicine</a>
+<a href="aesthetics.html" data-i18n="d2">Aesthetics</a>
+<a href="mental-health.html" data-i18n="d3">Mental health</a>
+<a href="index.html#fields" data-i18n="d4">Fields</a>
+<a href="publications.html" data-i18n="t003">Publications</a>
+<a href="mailto:imane_ferradj@naver.com" data-i18n="t004">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="play on-dark" id="steer">
+<div class="play-copy">
+<h1 data-i18n="v1h">Minimally invasive medicine</h1>
+<p class="lead" data-i18n="m0">The body has its own paths. A robot should be able to follow them without forcing its way.</p>
+<div class="steer-copy"><h2 data-i18n="t119" id="steer-title">Steer the tip yourself.</h2>
+
+<div class="steer-controls">
+<label class="steer-row"><span data-i18n="t121">Insertion</span><input dir="ltr" max="100" min="0" name="ins" type="range" value="35"/></label>
+<label class="steer-row only-3d"><span data-i18n="t145">Rotation</span><input dir="ltr" max="180" min="-180" name="rot" type="range" value="-60"/></label>
+<label class="steer-row"><span data-i18n="t122">Section 1</span><input dir="ltr" max="100" min="-100" name="s1" type="range" value="80"/></label>
+<label class="steer-row"><span data-i18n="t123">Section 2</span><input dir="ltr" max="100" min="-100" name="s2" type="range" value="40"/></label>
+<label class="steer-row"><span data-i18n="t124">Section 3</span><input dir="ltr" max="100" min="-100" name="s3" type="range" value="-10"/></label>
+</div>
+<div class="steer-bar">
+<p aria-live="polite" class="steer-score"><span class="num" dir="ltr"><b>0</b><span class="pct">%</span></span> <span data-i18n="t128">of the wall seen</span></p>
+<div class="steer-buttons">
+<button aria-pressed="false" class="button primary steer-scan" type="button"><span class="when-idle" data-i18n="t125">Scan for me</span><span class="when-busy" data-i18n="t126">Stop</span></button>
+<button class="button secondary steer-clear" data-i18n="t127" type="button">Clear the wall</button>
+</div>
+</div>
+</div>
+</div>
+<figure class="steer-stage">
+<div class="steer-view">
+<svg aria-label="The robot's tip inside the bladder. A cone shows what the camera sees, and the parts of the wall it has already seen are highlighted." class="steer-svg" data-i18n-alt="t130" role="img" viewBox="60 50 480 510"></svg>
+<canvas aria-label="A 3D bladder with the robot's tip inside. The parts of the wall the camera has seen turn rose, and a round window shows what the camera sees." class="steer-canvas" data-i18n-alt="t149" role="img" tabindex="0"></canvas>
+<button aria-label="Swap the main view and the camera view" aria-pressed="false" class="steer-inset" data-i18n-alt="t147" type="button"><span class="steer-inset-label"><span class="when-out" data-i18n="t146">Camera view</span><span class="when-cam" data-i18n="t150">Bladder view</span></span></button>
+<p class="steer-loading" data-i18n="t151">Loading the 3D bladder…</p>
+</div>
+<figcaption><span class="only-3d" data-i18n="t152">Each section of the tip is a strip of electroactive film. Give a section some voltage and it curves; turn the tip and combine the three sections, and the camera can look almost anywhere. The wall turns rose wherever the camera has already looked.</span><span class="only-2d" data-i18n="t120">Each section of the tip is a strip of electroactive film. Give a section some voltage and it curves; combine three and the camera can look almost anywhere. The wall turns rose wherever the camera has already looked.</span> <span class="only-3d" data-i18n="t148">Drag to turn the bladder, or tap the round window to look through the camera. The bladder is a 3D anatomical model; the robot is a sketch: its tip deforms in one plane that you can rotate, and each section's curvature grows with the square of its voltage, as it does for electrostrictive polymers.</span><span class="only-2d" data-i18n="t129">A sketch, not a model of the real robot: here the tip moves in a plane, and each section's curvature grows with the square of its voltage, as it does for electrostrictive polymers.</span></figcaption>
+</figure>
+</section>
+<section class="intro"><p data-i18n="m1">Many organs can be reached without an incision, through passages that are narrow, curved and fragile. A slender body that deforms can take these paths, and a tip that steers itself can look where a passive instrument struggles to look.</p></section>
+<section aria-labelledby="q-title" class="questions">
+<h2 id="q-title" data-i18n="q0">What I want to understand</h2>
+<div class="question-list">
+<article><h3 data-i18n="m2h">Actuating from within</h3><p data-i18n="m2p">Can a robot a few millimetres wide carry its own actuators? Thin electroactive films laid along the tube deform it directly, with no cables to pull from outside.</p></article>
+<article><h3 data-i18n="m3h">Seeing the whole wall</h3><p data-i18n="m3p">A camera helps only if nothing is missed. The shape of the robot and the path of its tip have to be chosen together, so that the view covers the organ.</p></article>
+<article><h3 data-i18n="m4h">Being trusted from afar</h3><p data-i18n="m4p">In telecystoscopy, the specialist and the patient may not be in the same room. The robot has to be precise, predictable, and able to sense its own shape and its contact with tissue.</p></article>
+</div>
+</section>
+<section class="draws">
+<h2 data-i18n="q1">The fields it draws on</h2>
+<ul><li><a href="index.html#field-continuum" data-i18n="f1h">Continuum and soft robotics</a></li><li><a href="index.html#field-materials" data-i18n="f2h">Smart materials</a></li><li><a href="index.html#field-modeling" data-i18n="f3h">Multiphysics and multiscale modeling</a></li><li><a href="index.html#field-control" data-i18n="f4h">Nonlinear control</a></li><li><a href="index.html#field-design" data-i18n="f5h">Design optimization</a></li></ul>
+</section>
+<section aria-labelledby="next-title" class="next">
+<div class="next-inner">
+<h2 id="next-title" data-i18n="t133">Let's exchange ideas.</h2>
+<p data-i18n="m13">If you are a urologist, an endoscopist, a materials scientist or a roboticist, I would be glad to compare our questions.</p>
+<a class="next-mail" dir="ltr" href="mailto:imane_ferradj@naver.com">imane_ferradj@naver.com</a>
+</div>
+</section>
+<a class="onward" data-world="rose" href="aesthetics.html">
+<span><span class="onward-label" data-i18n="q2">Next direction</span><strong data-i18n="v2h">Aesthetic soft robotics (ASR)</strong></span>
+<canvas aria-hidden="true" data-touch></canvas>
+</a>
+</main>
+<footer class="site-footer">
+<span>© <span id="year"></span> Imane Ferradj</span>
+<span data-i18n="t033">Soft and continuum robotics, Tarbes</span>
+<span class="footer-links"><a href="https://www.researchgate.net/profile/Imane-Ferradj" rel="noopener" target="_blank">ResearchGate</a><a href="https://orcid.org/0009-0004-0858-6509" rel="noopener" target="_blank">ORCID</a><a href="#top" data-i18n="t034">Back to top ↑</a></span>
+</footer>
+</body>
+</html>

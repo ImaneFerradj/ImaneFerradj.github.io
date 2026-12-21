@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="noimageindex" name="robots"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#ffaaba" name="theme-color"/>
+<script>(function(){var d=document.documentElement,l=null;d.classList.add("js");try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang")}catch(e){}if(l==="fr"||l==="ar"||l==="ja"||l==="ko"){d.lang=l;if(l==="ar")d.dir="rtl";d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},1500)}})();</script>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="Aesthetic soft robotics (ASR): soft robots for plastic surgery, skincare and makeup, a research direction by Imane Ferradj, with an interactive drawing of soft touch." name="description"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link crossorigin="" rel="preconnect" href="https://fonts.gstatic.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&amp;family=Albert+Sans:wght@400..600&amp;family=Noto+Naskh+Arabic:wght@500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500&amp;family=Shippori+Mincho:wght@500;600&amp;family=Gowun+Batang&amp;family=IBM+Plex+Sans+KR:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="assets/styles.css" rel="stylesheet"/>
+<script src="assets/analytics.js"></script>
+<script defer="" src="assets/i18n.js"></script>
+<script defer="" src="assets/script.js"></script>
+<script defer="" src="assets/directions.js"></script>
+<title data-i18n="ta">Aesthetic soft robotics (ASR) — Imane Ferradj</title>
+<meta content="Aesthetic soft robotics (ASR) — Imane Ferradj" property="og:title"/>
+<meta content="Aesthetic soft robotics (ASR): soft robots for plastic surgery, skincare and makeup, a research direction by Imane Ferradj, with an interactive drawing of soft touch." property="og:description"/>
+<meta content="https://imaneferradj.github.io/img/share-preview.jpg" property="og:image"/>
+<meta content="https://imaneferradj.github.io/aesthetics.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://imaneferradj.github.io/aesthetics.html" rel="canonical"/>
+</head>
+<body id="top" class="page-rose">
+<a class="skip-link" data-i18n="t137" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="nav-inner">
+<a class="brand page-link" href="index.html">Imane Ferradj</a>
+<div class="lang-switch">
+<select aria-label="Language / Langue / اللغة / 言語 / 언어">
+<option value="en">English</option>
+<option value="fr">Français</option>
+<option value="ar" lang="ar">العربية</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+<span></span><span></span>
+</button>
+<nav class="nav-links">
+<a href="medicine.html" data-i18n="d1">Medicine</a>
+<a href="aesthetics.html" aria-current="page" data-i18n="d2">Aesthetics</a>
+<a href="mental-health.html" data-i18n="d3">Mental health</a>
+<a href="index.html#fields" data-i18n="d4">Fields</a>
+<a href="publications.html" data-i18n="t003">Publications</a>
+<a href="mailto:imane_ferradj@naver.com" data-i18n="t004">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="play" data-world="rose">
+<div class="play-copy">
+<h1 data-i18n="v2h">Aesthetic soft robotics (ASR)</h1>
+<p class="lead" data-i18n="a0">No two faces are alike. A machine that touches one has to adapt to it.</p>
+<div class="play-controls">
+<h2 data-i18n="a5">Touch the face</h2>
+<p data-i18n="a6">Move over the drawing, then change the tool. With the same force, a soft tool spreads its contact and the pressure drops. A stiff one concentrates it on a point.</p>
+<label class="steer-row"><span data-i18n="a7">Stiffness</span><input dir="ltr" max="100" min="0" name="stiff" type="range" value="12"/></label>
+<label class="steer-row"><span data-i18n="a8">Force</span><input dir="ltr" max="100" min="0" name="force" type="range" value="70"/></label>
+<div class="readout" aria-live="polite">
+<p><b data-area dir="ltr">1×</b><span data-i18n="a9">contact area</span></p>
+<p><b data-pressure dir="ltr">100%</b><span data-i18n="a10">peak pressure</span></p>
+</div>
+</div>
+</div>
+<figure class="play-stage">
+<canvas data-touch role="img" aria-label="A drawn face touched by a round tool. The contact is coloured by pressure." data-i18n-alt="a12"></canvas>
+<figcaption data-i18n="a11">Compared with a rigid tool pressed with the same force. A simplified Hertz contact on an invented face, for illustration only.</figcaption>
+</figure>
+</section>
+<section class="intro"><p data-i18n="a1">Aesthetic soft robotics, or ASR, is the name I give to a research direction I am building: soft robots for plastic surgery, skincare and makeup. These practices share one difficulty. The surface is curved, compliant and alive, and everything depends on the quality of the touch.</p></section>
+<section aria-labelledby="q-title" class="questions">
+<h2 id="q-title" data-i18n="q0">What I want to understand</h2>
+<div class="question-list">
+<article><h3 data-i18n="a2h">A touch that adapts</h3><p data-i18n="a2p">Skin changes from one person to the next, and from the cheek to the eyelid. How much of that difference can the softness of the tool absorb before the controller has to act?</p></article>
+<article><h3 data-i18n="a3h">The knowledge in a hand</h3><p data-i18n="a3p">Surgeons and makeup artists know things with their hands that are rarely written down. Which part of that gesture can a soft robot learn, and which part should stay human?</p></article>
+<article><h3 data-i18n="a4h">Beauty without a template</h3><p data-i18n="a4p">An aesthetic robot should serve the idea a person has of their own face, and never impose one. I treat this as a design requirement, on the same level as safety.</p></article>
+</div>
+</section>
+<section class="draws">
+<h2 data-i18n="q1">The fields it draws on</h2>
+<ul><li><a href="index.html#field-materials" data-i18n="f2h">Smart materials</a></li><li><a href="index.html#field-modeling" data-i18n="f3h">Multiphysics and multiscale modeling</a></li><li><a href="index.html#field-control" data-i18n="f4h">Nonlinear control</a></li><li><a href="index.html#field-design" data-i18n="f5h">Design optimization</a></li></ul>
+</section>
+<section aria-labelledby="next-title" class="next">
+<div class="next-inner">
+<h2 id="next-title" data-i18n="t133">Let's exchange ideas.</h2>
+<p data-i18n="a13">This direction is new, and I want to build it with others. If you are a surgeon, a dermatologist, a makeup artist or a roboticist, tell me how you work.</p>
+<a class="next-mail" dir="ltr" href="mailto:imane_ferradj@naver.com">imane_ferradj@naver.com</a>
+</div>
+</section>
+<a class="onward" data-world="lilac" href="mental-health.html">
+<span><span class="onward-label" data-i18n="q2">Next direction</span><strong data-i18n="v3h">Psychiatric and mental healthcare</strong></span>
+<canvas aria-hidden="true" data-breath></canvas>
+</a>
+</main>
+<footer class="site-footer">
+<span>© <span id="year"></span> Imane Ferradj</span>
+<span data-i18n="t033">Soft and continuum robotics, Tarbes</span>
+<span class="footer-links"><a href="https://www.researchgate.net/profile/Imane-Ferradj" rel="noopener" target="_blank">ResearchGate</a><a href="https://orcid.org/0009-0004-0858-6509" rel="noopener" target="_blank">ORCID</a><a href="#top" data-i18n="t034">Back to top ↑</a></span>
+</footer>
+</body>
+</html>
