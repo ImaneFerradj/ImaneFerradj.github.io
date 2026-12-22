@@ -313,6 +313,9 @@ h2,h3,.subhero h1,.pub-group-title span,.next-mail,.brand,.section-tag,.pub-year
 .site-footer a:hover{color:#fff;text-decoration:underline}
 .site-footer :focus-visible{outline-color:var(--rose)}
 .footer-links{display:flex;gap:18px;flex-wrap:wrap}
+.site-footer{flex-wrap:wrap;max-width:none;margin:0}
+.footer-langs{display:flex;flex-wrap:wrap;gap:6px 18px;flex-basis:100%}
+.footer-langs [aria-current]{color:#fff}
 
 /* ---------- Arabic and Japanese ---------- */
 html:lang(ar) *,html:is(:lang(ja),:lang(ko)) *{letter-spacing:0!important}
