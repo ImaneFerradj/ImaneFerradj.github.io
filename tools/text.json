@@ -126,7 +126,15 @@
   "desc-aesthetics": "Aesthetic soft robotics (ASR): soft robots for plastic surgery, skincare and makeup, a research direction by Imane Ferradj, with an interactive drawing of soft touch.",
   "desc-mental-health": "Soft robotics for psychiatric and mental healthcare: expressive movement, rhythm and touch, a research direction by Imane Ferradj.",
   "desc-publications": "Publications of Imane Ferradj on electroactive polymer (EAP) actuators, hysteresis compensation, curvature control and continuum robots.",
-  "lang-nav": "Languages"
+  "lang-nav": "Languages",
+  "s1": "I am joining the MAVRICS team in Tarbes.",
+  "s2": "My next project is SENSAIR. It starts from slender continuum robots for minimally invasive medicine, and asks how the body of the robot can sense what it touches. The work takes place at Laboratoire Génie de Production (LGP), UTTOP.",
+  "s3": "Three of us coordinate the project.",
+  "s4": "Researcher in soft and continuum robotics",
+  "s5": "Associate Professor, LGP, UTTOP",
+  "s6": "Professor, LGP, UTTOP",
+  "s7": "Where it goes next",
+  "s8": "This direction continues in <a href=\"index.html#sensair\">SENSAIR</a>, a project I coordinate with <a href=\"https://bmauze.github.io/\" rel=\"noopener\" target=\"_blank\">Benjamin Mauzé</a> and <a href=\"https://m.rakoton.net/\" rel=\"noopener\" target=\"_blank\">Micky Rakotondrabe</a> in Tarbes."
  },
  "fr": {
   "a0": "Il n'y a pas deux visages identiques. Une machine qui en touche un doit s'y adapter.",
@@ -255,7 +263,15 @@
   "desc-aesthetics": "La robotique souple esthétique (ASR) : des robots souples pour la chirurgie plastique, le soin de la peau et le maquillage, une direction de recherche d'Imane Ferradj, avec un dessin interactif.",
   "desc-mental-health": "La robotique souple pour la psychiatrie et la santé mentale : mouvement expressif, rythme et toucher, une direction de recherche d'Imane Ferradj.",
   "desc-publications": "Publications d'Imane Ferradj sur les actionneurs en polymères électroactifs (EAP), la compensation de l'hystérésis, la commande en courbure et les robots continus.",
-  "lang-nav": "Langues"
+  "lang-nav": "Langues",
+  "s1": "Je rejoins l'équipe MAVRICS, à Tarbes.",
+  "s2": "Mon prochain projet s'appelle SENSAIR. Il part des robots continus et élancés pour la médecine mini-invasive, et demande comment le corps du robot peut percevoir ce qu'il touche. Il se déroule au Laboratoire Génie de Production (LGP), à l'UTTOP.",
+  "s3": "Nous sommes trois à coordonner le projet.",
+  "s4": "Chercheuse en robotique souple et continue",
+  "s5": "Maître de conférences, LGP, UTTOP",
+  "s6": "Professeur des universités, LGP, UTTOP",
+  "s7": "La suite",
+  "s8": "Cette direction se poursuit avec <a href=\"index.html#sensair\">SENSAIR</a>, un projet que je coordonne avec <a href=\"https://bmauze.github.io/\" rel=\"noopener\" target=\"_blank\">Benjamin Mauzé</a> et <a href=\"https://m.rakoton.net/\" rel=\"noopener\" target=\"_blank\">Micky Rakotondrabe</a>, à Tarbes."
  },
  "ar": {
   "a0": "لا يتشابه وجهان. وعلى الآلة التي تلمس وجهًا أن تتكيّف معه.",
@@ -384,7 +400,15 @@
   "desc-aesthetics": "الروبوتات اللينة التجميلية (ASR): روبوتات لينة للجراحة التجميلية والعناية بالبشرة والمكياج، اتجاه بحثي تعمل عليه Imane Ferradj، مع رسم تفاعلي للمسة اللينة.",
   "desc-mental-health": "الروبوتات اللينة للطب النفسي والصحة النفسية: حركة معبّرة وإيقاع ولمس، اتجاه بحثي تعمل عليه Imane Ferradj.",
   "desc-publications": "منشورات Imane Ferradj عن مشغّلات البوليمرات الكهروفعّالة (EAP) وتعويض التخلّف والتحكم في الانحناء والروبوتات المستمرة.",
-  "lang-nav": "اللغات"
+  "lang-nav": "اللغات",
+  "s1": "أنضمّ إلى فريق MAVRICS في تارب.",
+  "s2": "مشروعي القادم هو SENSAIR. ينطلق من الروبوتات المستمرة النحيلة للطب طفيف التوغّل، ويسأل كيف يمكن لجسم الروبوت أن يستشعر ما يلمسه. يجري العمل في مختبر هندسة الإنتاج (LGP) في UTTOP.",
+  "s3": "ننسّق المشروع نحن الثلاثة.",
+  "s4": "باحثة في الروبوتات اللينة والمستمرة",
+  "s5": "أستاذ محاضر، LGP، UTTOP",
+  "s6": "أستاذ جامعي، LGP، UTTOP",
+  "s7": "الخطوة التالية",
+  "s8": "يتواصل هذا الاتجاه في <a href=\"index.html#sensair\">SENSAIR</a>، وهو مشروع أنسّقه مع <a href=\"https://bmauze.github.io/\" rel=\"noopener\" target=\"_blank\">Benjamin Mauzé</a> و<a href=\"https://m.rakoton.net/\" rel=\"noopener\" target=\"_blank\">Micky Rakotondrabe</a> في تارب."
  },
  "ja": {
   "a0": "同じ顔はふたつとありません。顔に触れる機械は、その人に合わせなければなりません。",
@@ -513,7 +537,15 @@
   "desc-aesthetics": "エステティック・ソフトロボティクス（ASR）：形成外科、スキンケア、メイクのためのソフトロボット。Imane Ferradjが築いている研究の方向。やわらかな接触を試せる図つき。",
   "desc-mental-health": "精神医療とメンタルヘルスのためのソフトロボティクス。表情のある動き、リズム、触れること。Imane Ferradjの研究の方向。",
   "desc-publications": "電気活性高分子（EAP）アクチュエータ、ヒステリシス補償、曲率制御、連続体ロボットに関するImane Ferradjの論文。",
-  "lang-nav": "言語"
+  "lang-nav": "言語",
+  "s1": "タルブのMAVRICSチームに加わります。",
+  "s2": "次のプロジェクトはSENSAIRです。低侵襲医療のための細長い連続体ロボットを出発点に、ロボットの体が触れたものをどう感知できるかを問います。研究の場はUTTOPのLGP（Laboratoire Génie de Production）です。",
+  "s3": "3人でプロジェクトをコーディネートします。",
+  "s4": "ソフト・連続体ロボティクス研究者",
+  "s5": "准教授、LGP、UTTOP",
+  "s6": "教授、LGP、UTTOP",
+  "s7": "これから",
+  "s8": "この方向は<a href=\"index.html#sensair\">SENSAIR</a>へと続きます。<a href=\"https://bmauze.github.io/\" rel=\"noopener\" target=\"_blank\">Benjamin Mauzé</a>、<a href=\"https://m.rakoton.net/\" rel=\"noopener\" target=\"_blank\">Micky Rakotondrabe</a>とともにタルブでコーディネートするプロジェクトです。"
  },
  "ko": {
   "a0": "똑같은 얼굴은 없습니다. 얼굴에 닿는 기계는 그 얼굴에 맞춰야 합니다.",
@@ -642,6 +674,14 @@
   "desc-aesthetics": "에스테틱 소프트 로보틱스(ASR): 성형외과, 스킨케어, 메이크업을 위한 소프트 로봇. Imane Ferradj가 만들어 가는 연구 방향이며, 부드러운 접촉을 체험하는 그림이 있습니다.",
   "desc-mental-health": "정신의학과 정신 건강 돌봄을 위한 소프트 로보틱스. 표현하는 움직임, 리듬, 접촉을 다루는 Imane Ferradj의 연구 방향입니다.",
   "desc-publications": "전기활성 고분자(EAP) 구동기, 히스테리시스 보상, 곡률 제어, 연속체 로봇에 관한 Imane Ferradj의 논문.",
-  "lang-nav": "언어"
+  "lang-nav": "언어",
+  "s1": "타르브의 MAVRICS 팀에 합류합니다.",
+  "s2": "다음 프로젝트는 SENSAIR입니다. 최소 침습 의료를 위한 가늘고 긴 연속체 로봇에서 출발해, 로봇의 몸이 닿는 것을 어떻게 감지할 수 있는지 묻습니다. 연구는 UTTOP의 LGP(Laboratoire Génie de Production)에서 진행됩니다.",
+  "s3": "세 사람이 함께 프로젝트를 이끕니다.",
+  "s4": "소프트 및 연속체 로보틱스 연구자",
+  "s5": "부교수, LGP, UTTOP",
+  "s6": "교수, LGP, UTTOP",
+  "s7": "다음 단계",
+  "s8": "이 방향은 <a href=\"index.html#sensair\">SENSAIR</a>로 이어집니다. 타르브에서 <a href=\"https://bmauze.github.io/\" rel=\"noopener\" target=\"_blank\">Benjamin Mauzé</a>, <a href=\"https://m.rakoton.net/\" rel=\"noopener\" target=\"_blank\">Micky Rakotondrabe</a>와 함께 이끄는 프로젝트입니다."
  }
 }
