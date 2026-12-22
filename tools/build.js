@@ -34,8 +34,6 @@ function person(l) {
           "Multiphysics modeling", "Nonlinear control", "Hysteresis compensation", "Model predictive control",
           "Design optimization", "Bio-inspired robotics", "Medical robotics", "Telecystoscopy",
           "Aesthetic soft robotics", "Robotics for mental healthcare"],
-        memberOf: { "@type": "ResearchProject", name: "SENSAIR", parentOrganization: { "@type": "ResearchOrganization",
-          name: "Laboratoire Génie de Production (LGP), UTTOP, Tarbes" } },
         knowsLanguage: ["ar", "fr", "en", "ja"],
         sameAs: ["https://orcid.org/0009-0004-0858-6509", "https://www.researchgate.net/profile/Imane-Ferradj",
           "https://scholar.google.com/citations?user=D3_EBEYAAAAJ", "https://github.com/ImaneFerradj"] }
