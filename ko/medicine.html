@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="noimageindex" name="robots"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#0b1f6b" name="theme-color"/>
+<script>document.documentElement.classList.add("js")</script>
+<script src="../assets/lang.js"></script>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="전기활성 고분자로 구동하는 가늘고 긴 소프트 연속체 로봇. 최소 침습 의료와 원격 방광경 검사를 위한 연구이며, 직접 살펴볼 수 있는 3D 방광이 있습니다. Imane Ferradj." name="description"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link crossorigin="" rel="preconnect" href="https://fonts.gstatic.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&amp;family=Albert+Sans:wght@400..600&amp;family=Gowun+Batang&amp;family=IBM+Plex+Sans+KR:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<script src="../assets/analytics.js"></script>
+<script defer="" src="../assets/script.js"></script>
+<script defer="" src="../assets/steer.js"></script>
+<script defer="" src="../assets/steer3d.js"></script>
+<script defer="" src="../assets/directions.js"></script>
+<title>최소 침습 의료를 위한 소프트 연속체 로봇 — Imane Ferradj</title>
+<meta content="최소 침습 의료를 위한 소프트 연속체 로봇 — Imane Ferradj" property="og:title"/>
+<meta content="website" property="og:type"/>
+<meta content="Imane Ferradj" property="og:site_name"/>
+<meta content="전기활성 고분자로 구동하는 가늘고 긴 소프트 연속체 로봇. 최소 침습 의료와 원격 방광경 검사를 위한 연구이며, 직접 살펴볼 수 있는 3D 방광이 있습니다. Imane Ferradj." property="og:description"/>
+<meta content="https://imaneferradj.github.io/img/share-preview.jpg" property="og:image"/>
+<meta content="https://imaneferradj.github.io/ko/medicine.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://imaneferradj.github.io/ko/medicine.html" rel="canonical"/>
+<link href="https://imaneferradj.github.io/medicine.html" hreflang="x-default" rel="alternate"/>
+<link href="https://imaneferradj.github.io/medicine.html" hreflang="en" rel="alternate"/>
+<link href="https://imaneferradj.github.io/fr/medicine.html" hreflang="fr" rel="alternate"/>
+<link href="https://imaneferradj.github.io/ar/medicine.html" hreflang="ar" rel="alternate"/>
+<link href="https://imaneferradj.github.io/ja/medicine.html" hreflang="ja" rel="alternate"/>
+<link href="https://imaneferradj.github.io/ko/medicine.html" hreflang="ko" rel="alternate"/>
+</head>
+<body id="top" class="page-lapis home">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+<div class="nav-inner">
+<a class="brand page-link" href="index.html">Imane Ferradj</a>
+<div class="lang-switch">
+<select aria-label="Language / Langue / اللغة / 言語 / 언어">
+<option value="en">English</option>
+<option value="fr">Français</option>
+<option value="ar" lang="ar">العربية</option>
+<option value="ja" lang="ja">日本語</option>
+<option selected="" value="ko" lang="ko">한국어</option>
+</select>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+<span></span><span></span>
+</button>
+<nav class="nav-links">
+<a href="medicine.html" aria-current="page">의료</a>
+<a href="aesthetics.html">미용</a>
+<a href="mental-health.html">정신 건강</a>
+<a href="index.html#fields">연구 분야</a>
+<a href="publications.html">논문</a>
+<a href="mailto:imane_ferradj@naver.com">연락처</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="play on-dark" id="steer">
+<div class="play-copy">
+<h1>최소 침습 의료</h1>
+<p class="lead">몸에는 저마다의 길이 있습니다. 로봇은 억지로 밀고 들어가지 않고 그 길을 따라갈 수 있어야 합니다.</p>
+<div class="steer-copy"><h2 id="steer-title">끝단을 직접 조종해 보세요.</h2>
+
+<div class="steer-controls">
+<label class="steer-row"><span>삽입</span><input dir="ltr" max="100" min="0" name="ins" type="range" value="35"/></label>
+<label class="steer-row only-3d"><span>회전</span><input dir="ltr" max="180" min="-180" name="rot" type="range" value="-60"/></label>
+<label class="steer-row"><span>구간 1</span><input dir="ltr" max="100" min="-100" name="s1" type="range" value="80"/></label>
+<label class="steer-row"><span>구간 2</span><input dir="ltr" max="100" min="-100" name="s2" type="range" value="40"/></label>
+<label class="steer-row"><span>구간 3</span><input dir="ltr" max="100" min="-100" name="s3" type="range" value="-10"/></label>
+</div>
+<div class="steer-bar">
+<p aria-live="polite" class="steer-score"><span class="num" dir="ltr"><b>0</b><span class="pct">%</span></span> <span>벽 관찰됨</span></p>
+<div class="steer-buttons">
+<button aria-pressed="false" class="button primary steer-scan" type="button"><span class="when-idle">자동 스캔</span><span class="when-busy">정지</span></button>
+<button class="button secondary steer-clear" type="button">벽 초기화</button>
+</div>
+</div>
+</div>
+</div>
+<figure class="steer-stage">
+<div class="steer-view">
+<svg aria-label="방광 안에 있는 로봇의 끝단. 원뿔은 카메라가 보는 범위를 나타내고, 이미 본 벽은 강조되어 표시됩니다." class="steer-svg" role="img" viewBox="60 50 480 510"></svg>
+<canvas aria-label="로봇의 끝단이 들어 있는 3D 방광. 카메라가 본 벽은 분홍색으로 바뀌고, 둥근 창에 카메라 화면이 나타납니다." class="steer-canvas" role="img" tabindex="0"></canvas>
+<button aria-label="주 화면과 카메라 화면 바꾸기" aria-pressed="false" class="steer-inset" type="button"><span class="steer-inset-label"><span class="when-out">카메라 화면</span><span class="when-cam">방광 화면</span></span></button>
+<p class="steer-loading">3D 방광을 불러오는 중…</p>
+</div>
+<figcaption><span class="only-3d">끝단의 각 구간은 전기활성 필름 띠입니다. 전압을 가하면 휘어지고, 끝단을 돌리면서 세 구간을 조합하면 카메라가 거의 모든 곳을 볼 수 있습니다. 카메라가 이미 본 벽은 분홍색으로 바뀝니다.</span><span class="only-2d">끝단의 각 구간은 전기활성 필름 띠입니다. 전압을 가하면 휘어지고, 세 구간을 조합하면 카메라가 거의 모든 곳을 볼 수 있습니다. 카메라가 이미 본 벽은 분홍색으로 바뀝니다.</span> <span class="only-3d">드래그하면 방광이 회전하고, 둥근 창을 누르면 카메라 시점으로 볼 수 있습니다. 방광은 3D 해부학 모델이지만 로봇은 그림입니다. 끝단은 회전할 수 있는 한 평면에서 변형되며, 각 구간의 곡률은 전왜 고분자처럼 전압의 제곱에 비례해 커집니다.</span><span class="only-2d">실제 로봇의 모델이 아닌 그림입니다. 여기서 끝단은 한 평면에서 움직이며, 각 구간의 곡률은 전왜 고분자처럼 전압의 제곱에 비례해 커집니다.</span></figcaption>
+</figure>
+</section>
+<section class="intro"><p>많은 장기는 절개하지 않고도 좁고 굽은 연약한 통로를 통해 도달할 수 있습니다. 변형되는 가늘고 긴 몸은 그 길을 따라갈 수 있고, 스스로 방향을 바꾸는 끝단은 수동적인 기구로는 보기 어려운 곳을 볼 수 있습니다.</p></section>
+<section aria-labelledby="q-title" class="questions">
+<h2 id="q-title">이해하고 싶은 것</h2>
+<div class="question-list">
+<article><h3>안에서부터 구동하기</h3><p>폭이 몇 밀리미터에 불과한 로봇이 스스로 구동기를 지닐 수 있을까요? 튜브를 따라 배치한 얇은 전기활성 필름은 밖에서 케이블을 당기지 않고도 튜브를 직접 변형시킵니다.</p></article>
+<article><h3>벽 전체를 보기</h3><p>카메라는 놓치는 곳이 없어야 쓸모가 있습니다. 시야가 장기 전체를 덮도록 로봇의 형상과 끝단의 경로를 함께 선택해야 합니다.</p></article>
+<article><h3>멀리서도 믿을 수 있도록</h3><p>원격 방광경 검사에서는 전문의와 환자가 같은 방에 있지 않을 수 있습니다. 로봇은 정밀하고 예측 가능해야 하며, 자신의 형상과 조직과의 접촉을 감지할 수 있어야 합니다.</p></article>
+</div>
+</section>
+<section class="draws">
+<h2>바탕이 되는 분야</h2>
+<ul><li><a href="index.html#field-continuum">연속체 및 소프트 로보틱스</a></li><li><a href="index.html#field-materials">스마트 재료</a></li><li><a href="index.html#field-modeling">다중물리 및 다중스케일 모델링</a></li><li><a href="index.html#field-control">비선형 제어</a></li><li><a href="index.html#field-design">설계 최적화</a></li></ul>
+</section>
+<section aria-labelledby="next-title" class="next">
+<div class="next-inner">
+<h2 id="next-title">생각을 나눠요.</h2>
+<p>비뇨의학과 의사, 내시경 전문의, 재료 또는 로봇 연구자이시라면 서로의 질문을 나눌 수 있기를 바랍니다.</p>
+<a class="next-mail" dir="ltr" href="mailto:imane_ferradj@naver.com">imane_ferradj@naver.com</a>
+</div>
+</section>
+<a class="onward" data-world="rose" href="aesthetics.html">
+<span><span class="onward-label">다음 방향</span><strong>에스테틱 소프트 로보틱스(ASR)</strong></span>
+<canvas aria-hidden="true" data-touch></canvas>
+</a>
+</main>
+<footer class="site-footer">
+<span>© <span id="year"></span> Imane Ferradj</span>
+<span>소프트 및 연속체 로보틱스, 타르브</span>
+<span class="footer-links"><a href="https://www.researchgate.net/profile/Imane-Ferradj" rel="noopener" target="_blank">ResearchGate</a><a href="https://orcid.org/0009-0004-0858-6509" rel="noopener" target="_blank">ORCID</a><a href="#top">맨 위로 ↑</a></span>
+<nav aria-label="언어" class="footer-langs">
+<a href="../medicine.html" hreflang="en" lang="en">English</a>
+<a href="../fr/medicine.html" hreflang="fr" lang="fr">Français</a>
+<a href="../ar/medicine.html" hreflang="ar" lang="ar">العربية</a>
+<a href="../ja/medicine.html" hreflang="ja" lang="ja">日本語</a>
+<a href="../ko/medicine.html" hreflang="ko" lang="ko" aria-current="true">한국어</a>
+</nav>
+</footer>
+</body>
+</html>
