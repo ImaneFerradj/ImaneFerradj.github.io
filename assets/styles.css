@@ -170,6 +170,8 @@ h2,h3,.subhero h1,.pub-group-title span,.next-mail,.brand,.section-tag,.pub-year
 .question-list article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(14px,4vw,70px);padding:clamp(24px,2.8vw,40px) 0;border-top:1px solid var(--line);align-items:baseline}
 .question-list h3{margin:0;font-size:clamp(25px,2.5vw,38px);line-height:1.1}
 .question-list p{margin:0;max-width:33em;font-size:clamp(17px,1.35vw,20px)}
+.question-list p a{border-bottom:1px solid currentColor;color:var(--volt-deep);font-weight:500}
+.question-list p a:hover{color:var(--ink)}
 .draws{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(14px,4vw,70px);padding-top:clamp(28px,3vw,44px);align-items:baseline}
 .draws h2{margin:0;font-family:var(--sans);font-size:18px;font-weight:600;letter-spacing:0}
 .draws ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px}
@@ -184,18 +186,6 @@ h2,h3,.subhero h1,.pub-group-title span,.next-mail,.brand,.section-tag,.pub-year
 .onward:focus-visible{outline-offset:-6px}
 
 /* ---------- Contact ---------- */
-.project{max-width:var(--max);margin-inline:auto;padding:clamp(80px,10vw,150px) var(--gutter) 0}
-.project-copy{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,6vw,110px);align-items:end}
-.project h2{margin:0;font-size:clamp(36px,4.9vw,76px);line-height:1.04}
-.project-copy p{margin:0;font-size:clamp(17px,1.35vw,20px)}
-.project h3{margin:clamp(44px,5vw,76px) 0 18px;font-family:var(--sans);font-size:18px;font-weight:600;letter-spacing:0}
-.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
-.people li{border-top:1.5px solid var(--ink);padding-top:16px}
-.people strong{display:block;font-family:var(--serif);font-variation-settings:"opsz" 18;font-weight:500;font-size:clamp(24px,2.2vw,33px);line-height:1.2;color:var(--ink)}
-.people a{border-bottom:1.5px solid var(--rose)}
-.people a:hover{color:var(--volt-deep)}
-.people span{display:block;margin-top:6px;font-size:16px;color:var(--muted)}
-.draws p{margin:0;max-width:34em}
 .next{margin-top:clamp(80px,10vw,150px);background:var(--ink);color:rgba(226,232,255,.88);padding-block:clamp(72px,9vw,140px)}
 .next-inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,90px);align-items:end}
 .next h2{margin:0;color:#fff;font-size:clamp(50px,8vw,128px);line-height:.94;letter-spacing:-.035em}
@@ -336,7 +326,7 @@ html:lang(ar) h2,html:lang(ar) h3,html:lang(ar) h1,html:lang(ar) .pub-group-titl
 html:is(:lang(ja),:lang(ko)) body{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans JP",sans-serif}
 html:is(:lang(ja),:lang(ko)) h2,html:is(:lang(ja),:lang(ko)) h3,html:is(:lang(ja),:lang(ko)) h1,html:is(:lang(ja),:lang(ko)) .pub-group-title .section-tag{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",var(--serif);line-height:1.35;font-weight:500;word-break:auto-phrase;overflow-wrap:anywhere}
 html:lang(ar) p,html:lang(ar) li,html:is(:lang(ja),:lang(ko)) p,html:is(:lang(ja),:lang(ko)) li{line-height:1.8}
-html:is(:lang(ja),:lang(ko)) .project h2,html:is(:lang(ja),:lang(ko)) .statement h2,html:is(:lang(ja),:lang(ko)) .directions>h2{font-size:clamp(30px,3.8vw,58px)}
+html:is(:lang(ja),:lang(ko)) .statement h2,html:is(:lang(ja),:lang(ko)) .directions>h2{font-size:clamp(30px,3.8vw,58px)}
 html:is(:lang(ja),:lang(ko)) .section h2,html:is(:lang(ja),:lang(ko)) .field h3,html:is(:lang(ja),:lang(ko)) .subhero h1{font-size:clamp(28px,2.8vw,44px)}
 html:is(:lang(ja),:lang(ko)) .hero-copy h1{font-size:clamp(28px,3.5vw,54px)}
 html:lang(ar) .intro p{font-family:"Noto Naskh Arabic",serif;line-height:1.75}
@@ -356,7 +346,6 @@ html:lang(ar) .directions>h2,html:lang(ar) .next h2{font-size:clamp(40px,5.4vw,8
 html:lang(ko){word-break:keep-all}
 html:lang(ko) body{font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3,html:lang(ko) .intro p,html:lang(ko) .onward strong,html:lang(ko) .pub-group-title .section-tag{font-family:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",Batang,serif;font-weight:400;word-break:keep-all}
-html:lang(ar) .project h3,html:is(:lang(ja),:lang(ko)) .project h3{font-family:inherit;font-weight:600}
 html:lang(ko) .play h2,html:lang(ko) .draws h2{font-family:inherit;font-weight:600}
 
 /* ---------- Responsive ---------- */
@@ -371,7 +360,7 @@ html:lang(ko) .play h2,html:lang(ko) .draws h2{font-family:inherit;font-weight:6
   .lang-switch{margin-inline-start:auto}
 }
 @media (max-width:960px){
-  .project-copy,.people,.statement,.field-body,.next-inner,.split-head,.play,.question-list article,.draws,.onward{grid-template-columns:minmax(0,1fr)}
+  .statement,.field-body,.next-inner,.split-head,.play,.question-list article,.draws,.onward{grid-template-columns:minmax(0,1fr)}
   .worlds{flex-direction:column;height:auto}
   .world{flex:none;height:min(112vw,520px)}
   .world h3{min-height:0}
