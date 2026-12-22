@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="noimageindex" name="robots"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#0b1f6b" name="theme-color"/>
+<script>document.documentElement.classList.add("js")</script>
+<script src="../assets/lang.js"></script>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="Des robots souples et continus, élancés, actionnés par des polymères électroactifs, pour la médecine mini-invasive et la télécystoscopie, avec une vessie en 3D à explorer. Par Imane Ferradj." name="description"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link crossorigin="" rel="preconnect" href="https://fonts.gstatic.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&amp;family=Albert+Sans:wght@400..600&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<script src="../assets/analytics.js"></script>
+<script defer="" src="../assets/script.js"></script>
+<script defer="" src="../assets/steer.js"></script>
+<script defer="" src="../assets/steer3d.js"></script>
+<script defer="" src="../assets/directions.js"></script>
+<title>Robots souples continus pour la médecine mini-invasive — Imane Ferradj</title>
+<meta content="Robots souples continus pour la médecine mini-invasive — Imane Ferradj" property="og:title"/>
+<meta content="website" property="og:type"/>
+<meta content="Imane Ferradj" property="og:site_name"/>
+<meta content="Des robots souples et continus, élancés, actionnés par des polymères électroactifs, pour la médecine mini-invasive et la télécystoscopie, avec une vessie en 3D à explorer. Par Imane Ferradj." property="og:description"/>
+<meta content="https://imaneferradj.github.io/img/share-preview.jpg" property="og:image"/>
+<meta content="https://imaneferradj.github.io/fr/medicine.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://imaneferradj.github.io/fr/medicine.html" rel="canonical"/>
+<link href="https://imaneferradj.github.io/medicine.html" hreflang="x-default" rel="alternate"/>
+<link href="https://imaneferradj.github.io/medicine.html" hreflang="en" rel="alternate"/>
+<link href="https://imaneferradj.github.io/fr/medicine.html" hreflang="fr" rel="alternate"/>
+<link href="https://imaneferradj.github.io/ar/medicine.html" hreflang="ar" rel="alternate"/>
+<link href="https://imaneferradj.github.io/ja/medicine.html" hreflang="ja" rel="alternate"/>
+<link href="https://imaneferradj.github.io/ko/medicine.html" hreflang="ko" rel="alternate"/>
+</head>
+<body id="top" class="page-lapis home">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header">
+<div class="nav-inner">
+<a class="brand page-link" href="index.html">Imane Ferradj</a>
+<div class="lang-switch">
+<select aria-label="Language / Langue / اللغة / 言語 / 언어">
+<option value="en">English</option>
+<option selected="" value="fr">Français</option>
+<option value="ar" lang="ar">العربية</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select>
+</div>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+<span></span><span></span>
+</button>
+<nav class="nav-links">
+<a href="medicine.html" aria-current="page">Médecine</a>
+<a href="aesthetics.html">Esthétique</a>
+<a href="mental-health.html">Santé mentale</a>
+<a href="index.html#fields">Domaines</a>
+<a href="publications.html">Publications</a>
+<a href="mailto:imane_ferradj@naver.com">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="play on-dark" id="steer">
+<div class="play-copy">
+<h1>Médecine mini-invasive</h1>
+<p class="lead">Le corps a ses propres chemins. Un robot devrait pouvoir les suivre sans forcer le passage.</p>
+<div class="steer-copy"><h2 id="steer-title">Pilotez l'extrémité vous-même.</h2>
+
+<div class="steer-controls">
+<label class="steer-row"><span>Insertion</span><input dir="ltr" max="100" min="0" name="ins" type="range" value="35"/></label>
+<label class="steer-row only-3d"><span>Rotation</span><input dir="ltr" max="180" min="-180" name="rot" type="range" value="-60"/></label>
+<label class="steer-row"><span>Section 1</span><input dir="ltr" max="100" min="-100" name="s1" type="range" value="80"/></label>
+<label class="steer-row"><span>Section 2</span><input dir="ltr" max="100" min="-100" name="s2" type="range" value="40"/></label>
+<label class="steer-row"><span>Section 3</span><input dir="ltr" max="100" min="-100" name="s3" type="range" value="-10"/></label>
+</div>
+<div class="steer-bar">
+<p aria-live="polite" class="steer-score"><span class="num" dir="ltr"><b>0</b><span class="pct">%</span></span> <span>de la paroi observée</span></p>
+<div class="steer-buttons">
+<button aria-pressed="false" class="button primary steer-scan" type="button"><span class="when-idle">Balayer pour moi</span><span class="when-busy">Arrêter</span></button>
+<button class="button secondary steer-clear" type="button">Effacer la paroi</button>
+</div>
+</div>
+</div>
+</div>
+<figure class="steer-stage">
+<div class="steer-view">
+<svg aria-label="L'extrémité du robot dans la vessie. Un cône montre ce que voit la caméra, et les zones de la paroi déjà observées sont mises en évidence." class="steer-svg" role="img" viewBox="60 50 480 510"></svg>
+<canvas aria-label="Une vessie en 3D avec l'extrémité du robot à l'intérieur. Les zones de la paroi déjà vues par la caméra deviennent roses, et une fenêtre ronde montre l'image de la caméra." class="steer-canvas" role="img" tabindex="0"></canvas>
+<button aria-label="Échanger la vue principale et la vue caméra" aria-pressed="false" class="steer-inset" type="button"><span class="steer-inset-label"><span class="when-out">Vue caméra</span><span class="when-cam">Vue de la vessie</span></span></button>
+<p class="steer-loading">Chargement de la vessie en 3D…</p>
+</div>
+<figcaption><span class="only-3d">Chaque section de l'extrémité est une bande de film électroactif. Appliquez-lui une tension et elle se courbe ; faites tourner l'extrémité et combinez les trois sections, et la caméra peut regarder presque partout. La paroi devient rose là où la caméra a déjà regardé.</span><span class="only-2d">Chaque section de l'extrémité est une bande de film électroactif. Appliquez-lui une tension et elle se courbe ; en combinant les trois, la caméra peut regarder presque partout. La paroi devient rose là où la caméra a déjà regardé.</span> <span class="only-3d">Faites glisser pour tourner la vessie, ou touchez la fenêtre ronde pour regarder à travers la caméra. La vessie est un modèle anatomique en 3D ; le robot, lui, est un croquis : son extrémité se courbe dans un plan que vous pouvez faire tourner, et la courbure de chaque section croît avec le carré de sa tension, comme pour les polymères électrostrictifs.</span><span class="only-2d">Un croquis, pas un modèle du vrai robot : ici l'extrémité se déplace dans un plan, et la courbure de chaque section croît avec le carré de sa tension, comme pour les polymères électrostrictifs.</span></figcaption>
+</figure>
+</section>
+<section class="intro"><p>De nombreux organes sont accessibles sans incision, par des passages étroits, courbes et fragiles. Un corps élancé qui se déforme peut emprunter ces chemins, et une extrémité qui s'oriente d'elle-même peut regarder là où un instrument passif regarde difficilement.</p></section>
+<section aria-labelledby="q-title" class="questions">
+<h2 id="q-title">Ce que je veux comprendre</h2>
+<div class="question-list">
+<article><h3>Actionner de l'intérieur</h3><p>Un robot de quelques millimètres de large peut-il porter ses propres actionneurs ? De minces films électroactifs disposés le long du tube le déforment directement, sans câble à tirer depuis l'extérieur.</p></article>
+<article><h3>Voir toute la paroi</h3><p>Une caméra n'est utile que si rien ne lui échappe. La forme du robot et le trajet de son extrémité doivent être choisis ensemble, pour que la vue couvre l'organe.</p></article>
+<article><h3>Inspirer confiance à distance</h3><p>En télécystoscopie, le spécialiste et le patient peuvent ne pas être dans la même pièce. Le robot doit être précis, prévisible, et capable de percevoir sa propre forme et son contact avec les tissus.</p></article>
+</div>
+</section>
+<section class="draws">
+<h2>Les domaines mobilisés</h2>
+<ul><li><a href="index.html#field-continuum">Robotique continue et souple</a></li><li><a href="index.html#field-materials">Matériaux intelligents</a></li><li><a href="index.html#field-modeling">Modélisation multiphysique et multi-échelle</a></li><li><a href="index.html#field-control">Commande non linéaire</a></li><li><a href="index.html#field-design">Optimisation de conception</a></li></ul>
+</section>
+<section aria-labelledby="next-title" class="next">
+<div class="next-inner">
+<h2 id="next-title">Échangeons des idées.</h2>
+<p>Si vous êtes urologue, endoscopiste, spécialiste des matériaux ou roboticien, je serais ravie de confronter nos questions.</p>
+<a class="next-mail" dir="ltr" href="mailto:imane_ferradj@naver.com">imane_ferradj@naver.com</a>
+</div>
+</section>
+<a class="onward" data-world="rose" href="aesthetics.html">
+<span><span class="onward-label">Direction suivante</span><strong>Robotique souple esthétique (ASR)</strong></span>
+<canvas aria-hidden="true" data-touch></canvas>
+</a>
+</main>
+<footer class="site-footer">
+<span>© <span id="year"></span> Imane Ferradj</span>
+<span>Robotique souple et continue, Tarbes</span>
+<span class="footer-links"><a href="https://www.researchgate.net/profile/Imane-Ferradj" rel="noopener" target="_blank">ResearchGate</a><a href="https://orcid.org/0009-0004-0858-6509" rel="noopener" target="_blank">ORCID</a><a href="#top">Haut de page ↑</a></span>
+<nav aria-label="Langues" class="footer-langs">
+<a href="../medicine.html" hreflang="en" lang="en">English</a>
+<a href="../fr/medicine.html" hreflang="fr" lang="fr" aria-current="true">Français</a>
+<a href="../ar/medicine.html" hreflang="ar" lang="ar">العربية</a>
+<a href="../ja/medicine.html" hreflang="ja" lang="ja">日本語</a>
+<a href="../ko/medicine.html" hreflang="ko" lang="ko">한국어</a>
+</nav>
+</footer>
+</body>
+</html>
